@@ -1,6 +1,6 @@
 cask "wingg" do
-  version "0.19.0"
-  sha256 "797ee56548aba7f816e2925c547bfe63c1938801c50ab709b1ff9b509e0ea88a"
+  version "0.20.0"
+  sha256 "7193314ae7b51b7741b917de6d282c7c490c8f470d75fcb7bd1640d8c09c9973"
 
   url "https://github.com/augustohub/wingg-releases/releases/download/v#{version}/Wingg-#{version}.zip"
   name "Wingg"
